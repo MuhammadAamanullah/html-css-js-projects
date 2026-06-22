@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kanban Board</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Simple Kanban Board</h1>
+      <div class="kanban-board">
+        <div class="list over" id="list1">
+          <h2>To Do</h2>
+          <div class="card" draggable="true" id="card1">Wash dishes</div>
+        </div>
+        <div class="list over" id="list2">
+          <h2>In Progress</h2>
+          <div class="card" draggable="true" id="card2">Buy groceries</div>
+        </div>
+        <div class="list over" id="list3">
+          <h2>Done</h2>
+          <div class="card" draggable="true" id="card3">Wash dishes</div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

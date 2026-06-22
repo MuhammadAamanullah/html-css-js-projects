@@ -1,0 +1,137 @@
+/* basicreset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #f5efe6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: sans-serif;
+  padding: 1 rem;
+}
+.container {
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+  width: 100%;
+  max-width: 600px;
+}
+.screen {
+  padding: 2rem;
+  display: none;
+  text-align: center;
+}
+.screen.active {
+  display: block;
+}
+#start-screen h1 {
+  color: #e86a32;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+.quiz-header {
+  margin-bottom: 2rem;
+}
+#question-text {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 1rem;
+  line-height: 1.4;
+}
+#quiz-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  color: #666;
+  margin-bottom: 10px;
+}
+.answers-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+.answer-btn {
+  background-color: #f8f0e6;
+  border: none;
+  padding: 1rem;
+  border-radius: 10px;
+  border: 2px solid #eadbc8;
+  cursor: pointer;
+  text-align: left;
+  transition:
+    background-color 0.3s,
+    border-color 0.3s;
+}
+.answer-btn:hover {
+  background-color: #eadbc8;
+  border-color: #dac0ad;
+}
+.answer-btn.correct {
+  background-color: #e6fff0;
+  border-color: #a5d6a7;
+}
+.answer-btn.incorrect {
+  background-color: #fff0f0;
+  border-color: #ffbdbd;
+  color: #dc3545;
+}
+.progress-bar {
+  height: 10px;
+  background-color: #dc3545;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-bottom: 1rem;
+  margin-top: 20px;
+}
+
+.progress {
+  width: 0%;
+  height: 100%;
+  background-color: #e86a32;
+  transition: width 0.3s;
+}
+#result-screen h1 {
+  color: #e86a32;
+  margin-bottom: 2rem;
+}
+.result-message p {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 1 rem;
+}
+
+#performance-message {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #e86a32;
+}
+
+button {
+  background-color: #e86a32;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 1rem 2rem;
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: background-color 0.3s;
+  margin-top: 1rem;
+}
+button:hover {
+  background-color: #d45b28;
+}
+
+/* responsive design */
+@media (max-width: 500px) {
+  .screen {
+    padding: 1rem;
+  }
+  #start-screen h1 {
+    font-size: 2rem;
+  }
+}

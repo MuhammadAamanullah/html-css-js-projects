@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #dcdcdc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: poppins;
+  min-height: 100vh;
+  font-family: poppins;
+}
+.container {
+  width: 100%;
+  max-width: 1000px;
+  text-align: center;
+}
+.container h1 {
+  font-size: 40px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.kanban-board {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.list {
+  text-align: center;
+  width: 100%;
+  min-width: 30%;
+  margin: 10px;
+  border-color: #dcdcdc;
+  border-radius: 20px;
+  background-color: rgb(180, 184, 183);
+  height: 400px;
+  box-shadow: 0 4px 8px rgb(0, 0, 0, 0.3);
+}
+.list.over {
+  background-color: #adadad;
+}
+.list h2 {
+  margin: 1rem;
+  color: rgb(53, 54, 53);
+}
+.card {
+  background-color: #dcdcdc;
+  color: #000000;
+  padding: 10px;
+  border-radius: 5px;
+  margin: 1rem;
+  cursor: grab;
+  box-shadow: 0 2px 4px rgb(0, 0, 0, 0.2);
+  transition: box-shadow 0.2s transform 0.2s;
+}
+
+.card:active {
+  cursor: grabbing;
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgb(0, 0, 0, 0.2);
+}
