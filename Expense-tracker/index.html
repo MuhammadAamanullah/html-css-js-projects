@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Expense Tracker</h1>
+      <div class="balance-container">
+        <h3>Your Balance</h3>
+        <p>$0</p>
+        <div class="summary">
+          <div class="income">
+            <h2>Income</h2>
+            <p class="income-amount">$0</p>
+          </div>
+          <div class="expenses">
+            <h2>Expenses</h2>
+            <p class="expense-amount">$0</p>
+          </div>
+        </div>
+      </div>
+      <div class="main-content">
+        <div class="transaction-container">
+          <h2>Transactions</h2>
+          <ul id="transaction-list"></ul>
+        </div>
+        <div class="form-container">
+          <h2>Add Transaction</h2>
+          <form id="transaction-from">
+            <div class="form-group">
+              <label for="description">Description</label>
+              <input
+                type="text"
+                placeholder="Enter Description"
+                required
+                id="description"
+              />
+              <label for="amount">Amount</label>
+              <input
+                type="number"
+                placeholder="Enter amount"
+                required
+                id="amount"
+              />
+              <small>Use (-) for expenses</small>
+              <button type="submit">Add Transaction</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
